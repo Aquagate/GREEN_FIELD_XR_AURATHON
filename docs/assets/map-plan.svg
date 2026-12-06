@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="760" viewBox="0 0 1040 760" role="img" aria-labelledby="title description">
+<title id="title">こもれび再生緑地 — 平面図（合成）</title>
+<desc id="description">公開審査用の完全架空図。104×76メートルという仮想寸法で構成し、地形、園路、樹木、設備はすべて新規に作成。実在する緑地、地理座標、測量結果、撮影画像とは対応しません。ローカル座標は右がxの正方向、下がyの正方向。相対高さは設定上の北側8メートルから南側0メートルです。</desc>
+<defs>
+  <pattern id="regeneration" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M 0 0 V 14" stroke="#369884" stroke-opacity=".25" stroke-width="4"/></pattern>
+  <linearGradient id="crown" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#9bbd70"/><stop offset="1" stop-color="#376e40"/></linearGradient>
+  <pattern id="grass" width="52" height="43" patternUnits="userSpaceOnUse"><path d="M 12 26 l -3 -6 m 3 6 l 3 -8 m 25 6 l -2 -5 m 2 5 l 4 -6" fill="none" stroke="#6f9660" stroke-opacity=".16" stroke-width="1.6" stroke-linecap="round"/></pattern>
+  <clipPath id="extent"><rect width="1040" height="760"/></clipPath>
+</defs>
+<g font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif" clip-path="url(#extent)">
+<rect width="1040" height="760" fill="#f5f8ef"/>
+<g id="synthetic-terrain" data-relative-height="0-8m">
+<path d="M -20 673 C 150 639 298 693 452 675 S 789 640 1060 668 L 1060 -20 L -20 -20 Z" fill="#e8f0d8"/>
+<path d="M -20 578 C 150 544 298 598 452 580 S 789 545 1060 573 L 1060 -20 L -20 -20 Z" fill="#dce8c5"/>
+<path d="M -20 483 C 150 449 298 503 452 485 S 789 450 1060 478 L 1060 -20 L -20 -20 Z" fill="#c7dcb1"/>
+<path d="M -20 388 C 150 354 298 408 452 390 S 789 355 1060 383 L 1060 -20 L -20 -20 Z" fill="#b1ce9d"/>
+<path d="M -20 293 C 150 259 298 313 452 295 S 789 260 1060 288 L 1060 -20 L -20 -20 Z" fill="#92ba84"/>
+<path d="M -20 198 C 150 164 298 218 452 200 S 789 165 1060 193 L 1060 -20 L -20 -20 Z" fill="#70a16a"/>
+<path d="M -20 103 C 150 69 298 123 452 105 S 789 70 1060 98 L 1060 -20 L -20 -20 Z" fill="#497d51"/>
+<rect width="1040" height="760" fill="#fbfdf7" opacity=".72"/>
+</g>
+<rect x="20" y="20" width="1000" height="720" rx="18" fill="none" stroke="#51734e" stroke-opacity=".4" stroke-width="2" stroke-dasharray="8 7"/>
+<g id="low-vegetation" fill="#a8c68e" fill-opacity=".38" stroke="#81a56b" stroke-width="1.5">
+<path d="M 77 316 Q 113 276 183 302 Q 224 323 202 378 Q 185 433 129 445 Q 75 428 77 376 Z"/>
+<path d="M 87 504 Q 131 454 201 483 Q 251 509 221 570 Q 192 631 121 621 Q 72 597 87 548 Z"/>
+<path d="M 808 83 Q 863 56 923 80 Q 962 105 945 147 Q 918 185 856 164 Q 801 148 808 111 Z"/>
+<path d="M 815 610 Q 857 578 920 598 Q 965 631 934 672 Q 899 696 845 670 Q 814 649 815 610 Z"/>
+</g>
+<g id="relative-height-contours" fill="none" stroke="#66875b" stroke-linecap="round">
+<path data-relative-height="1m" d="M -20 673 C 150 639 298 693 452 675 S 789 640 1060 668" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="2m" d="M -20 578 C 150 544 298 598 452 580 S 789 545 1060 573" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="3m" d="M -20 483 C 150 449 298 503 452 485 S 789 450 1060 478" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="4m" d="M -20 388 C 150 354 298 408 452 390 S 789 355 1060 383" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="5m" d="M -20 293 C 150 259 298 313 452 295 S 789 260 1060 288" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="6m" d="M -20 198 C 150 164 298 218 452 200 S 789 165 1060 193" opacity=".38" stroke-width="1.3"/>
+<path data-relative-height="7m" d="M -20 103 C 150 69 298 123 452 105 S 789 70 1060 98" opacity=".38" stroke-width="1.3"/>
+</g>
+<g id="fictional-paths" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 540 780 C 544 700 475 711 466 644 C 456 577 568 546 535 477 C 501 409 358 455 365 365 C 372 286 635 296 638 212 C 640 128 605 79 615 -20" stroke="#fafcf4" stroke-width="36"/>
+<path d="M 540 780 C 544 700 475 711 466 644 C 456 577 568 546 535 477 C 501 409 358 455 365 365 C 372 286 635 296 638 212 C 640 128 605 79 615 -20" stroke="#c6ba9a" stroke-width="29"/>
+<path d="M 540 780 C 544 700 475 711 466 644 C 456 577 568 546 535 477 C 501 409 358 455 365 365 C 372 286 635 296 638 212 C 640 128 605 79 615 -20" stroke="#eee6cf" stroke-width="26"/>
+<path d="M 385 327 C 345 295 310 286 300 273.6" stroke="#fafcf4" stroke-width="28"/>
+<path d="M 385 327 C 345 295 310 286 300 273.6" stroke="#c6ba9a" stroke-width="21"/>
+<path d="M 385 327 C 345 295 310 286 300 273.6" stroke="#eee6cf" stroke-width="18"/>
+<path d="M 466 644 Q 478 654 499.2 653.6" stroke="#fafcf4" stroke-width="24"/>
+<path d="M 466 644 Q 478 654 499.2 653.6" stroke="#c6ba9a" stroke-width="17"/>
+<path d="M 466 644 Q 478 654 499.2 653.6" stroke="#eee6cf" stroke-width="14"/>
+</g>
+<g id="regeneration-zone" data-x-min="0.12" data-y-min="0.12" data-x-max="0.42" data-y-max="0.36">
+<rect x="124.8" y="91.2" width="312" height="182.4" rx="5" fill="#d9eee0" fill-opacity=".55"/>
+<rect x="124.8" y="91.2" width="312" height="182.4" rx="5" fill="url(#regeneration)" stroke="#fff" stroke-width="5"/>
+<rect x="124.8" y="91.2" width="312" height="182.4" rx="5" fill="none" stroke="#288472" stroke-width="2.5" stroke-dasharray="9 5"/>
+</g>
+<g id="fictional-trees" aria-label="同じ仮想位置に配置した10本の樹木">
+<g id="tree-1" data-tree-index="1" data-x="0.22" data-y="0.24" transform="translate(228.8 182.4)">
+<circle r="36" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -22.3 -4.3 Q -18.0 -25.2 0 -22.3 Q 25.9 -18.0 22.7 6.5 Q 11.5 27.7 -11.9 19.4" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-2" data-tree-index="2" data-x="0.36" data-y="0.20" transform="translate(374.4 152.0)">
+<circle r="33" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -20.5 -4.0 Q -16.5 -23.1 0 -20.5 Q 23.8 -16.5 20.8 5.9 Q 10.6 25.4 -10.9 17.8" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-3" data-tree-index="3" data-x="0.54" data-y="0.18" transform="translate(561.6 136.8)">
+<circle r="40" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -24.8 -4.8 Q -20.0 -28.0 0 -24.8 Q 28.8 -20.0 25.2 7.2 Q 12.8 30.8 -13.2 21.6" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-4" data-tree-index="4" data-x="0.72" data-y="0.25" transform="translate(748.8 190.0)">
+<circle r="37" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -22.9 -4.4 Q -18.5 -25.9 0 -22.9 Q 26.6 -18.5 23.3 6.7 Q 11.8 28.5 -12.2 20.0" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-5" data-tree-index="5" data-x="0.80" data-y="0.43" transform="translate(832.0 326.8)">
+<circle r="42" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -26.0 -5.0 Q -21.0 -29.4 0 -26.0 Q 30.2 -21.0 26.5 7.6 Q 13.4 32.3 -13.9 22.7" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-6" data-tree-index="6" data-x="0.65" data-y="0.54" transform="translate(676.0 410.4)">
+<circle r="37" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -22.9 -4.4 Q -18.5 -25.9 0 -22.9 Q 26.6 -18.5 23.3 6.7 Q 11.8 28.5 -12.2 20.0" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-7" data-tree-index="7" data-x="0.44" data-y="0.43" transform="translate(457.6 326.8)">
+<circle r="39" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -24.2 -4.7 Q -19.5 -27.3 0 -24.2 Q 28.1 -19.5 24.6 7.0 Q 12.5 30.0 -12.9 21.1" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-8" data-tree-index="8" data-x="0.27" data-y="0.52" transform="translate(280.8 395.2)">
+<circle r="36" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -22.3 -4.3 Q -18.0 -25.2 0 -22.3 Q 25.9 -18.0 22.7 6.5 Q 11.5 27.7 -11.9 19.4" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-9" data-tree-index="9" data-x="0.29" data-y="0.73" transform="translate(301.6 554.8)">
+<circle r="42" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -26.0 -5.0 Q -21.0 -29.4 0 -26.0 Q 30.2 -21.0 26.5 7.6 Q 13.4 32.3 -13.9 22.7" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+<g id="tree-10" data-tree-index="10" data-x="0.59" data-y="0.76" transform="translate(613.6 577.6)">
+<circle r="40" fill="#e0ebce" stroke="#5c8558" stroke-width="2.4"/>
+<path d="M -24.8 -4.8 Q -20.0 -28.0 0 -24.8 Q 28.8 -20.0 25.2 7.2 Q 12.8 30.8 -13.2 21.6" fill="none" stroke="#a7c294" stroke-width="2"/>
+<circle class="trunk" cx="0" cy="0" r="3.6" fill="#fffef5" stroke="#375c3b" stroke-width="1.8"/>
+</g>
+</g>
+<g id="fictional-fence" data-x="0.88" data-y-start="0.30" data-y-end="0.70" stroke="#6f7d75" stroke-linecap="round">
+<path d="M 915.2 228 V 532" stroke="#fafff6" stroke-width="9"/>
+<path d="M 915.2 228 V 532" stroke-width="4"/>
+<path d="M 906.2 228 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 266 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 304 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 342 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 380 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 418 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 456 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 494 H 924.2" stroke-width="3.5"/>
+<path d="M 906.2 532 H 924.2" stroke-width="3.5"/>
+</g>
+<g id="fictional-bench" data-x="0.48" data-y="0.86" transform="translate(499.2 653.6)" fill="#947a57" stroke="#fffdf4" stroke-width="1.4">
+<rect x="-21" y="-13" width="42" height="7" rx="2"/>
+<rect x="-21" y="-3" width="42" height="10" rx="2"/>
+<path d="M -14 7 V 14 M 14 7 V 14" fill="none" stroke="#665d4d" stroke-width="3.5"/>
+</g>
+<g id="feature-labels" paint-order="stroke" stroke="#fbfff7" stroke-width="5" stroke-linejoin="round">
+<text x="146" y="258" font-size="19" fill="#256c5e" font-weight="600">再生管理区画（仮）</text>
+<text x="120" y="592" font-size="21" fill="#4d7044" >草地</text>
+<text x="838" y="118" font-size="20" fill="#3c623b" >低木帯</text>
+<text x="387" y="553" font-size="20" fill="#705d3f" >園路（仮想）</text>
+<text x="530" y="677" font-size="18" fill="#665b46" >ベンチ（仮）</text>
+<text x="858" y="565" font-size="18" fill="#526559" >柵（仮）</text>
+</g>
+<g id="map-heading"><rect x="72" y="28" width="535" height="62" rx="10" fill="#fff" fill-opacity=".94" stroke="#d4e1cf"/>
+<text x="90" y="55" font-size="24" fill="#264b35" font-weight="700">こもれび再生緑地</text>
+<text x="90" y="78" font-size="17" fill="#4d6c52" >平面図（合成）</text>
+</g>
+<g id="height-notes" paint-order="stroke" stroke="#fbfff7" stroke-width="4">
+<text x="991" y="53" font-size="18" fill="#36553c" text-anchor="end">北側・高 8 m</text>
+<text x="991" y="710" font-size="18" fill="#36553c" text-anchor="end">南側・低 0 m</text>
+</g>
+<g id="legend"><rect x="72" y="663" width="351" height="73" rx="10" fill="#fff" fill-opacity=".94" stroke="#d4e1cf"/>
+<circle cx="94" cy="684" r="8" fill="#d8e8c9" stroke="#53794d" stroke-width="2"/>
+<path d="M 258 684 H 288" stroke="#c6ba9a" stroke-width="10"/>
+<path d="M 258 684 H 288" stroke="#eee6cf" stroke-width="7"/>
+<rect x="85" y="709" width="18" height="14" fill="#d9eee0" stroke="#288472" stroke-width="1.5" stroke-dasharray="4 2"/>
+<path d="M 258 716 H 288 M 264 711 V 721 M 282 711 V 721" stroke="#6f7d75" stroke-width="2.5"/>
+</g>
+<text x="110" y="691" font-size="17" fill="#294c35" >樹木（10本）</text>
+<text x="298" y="691" font-size="17" fill="#294c35" >園路</text>
+<text x="110" y="723" font-size="17" fill="#294c35" >再生管理区画</text>
+<text x="298" y="723" font-size="17" fill="#294c35" >柵</text>
+<text x="991" y="737" font-size="15" fill="#56715a" text-anchor="end">104 × 76 m｜仮想寸法・実測値ではありません</text>
+</g></svg>
